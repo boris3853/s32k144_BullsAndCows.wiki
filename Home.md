@@ -30,8 +30,8 @@ GPIO 핀배열
 ### 3 PORTB
 | PORTB | Usage |
 |:-----:|:-----:|
-|   6    |   RED LED    |
-|   7   |   RED LED    |
+|   0    |   RED LED    |
+|   1   |   RED LED    |
 |   17    |   G LED    |
 |   14    |   G LED    |
 |   15    |   G LED    |
